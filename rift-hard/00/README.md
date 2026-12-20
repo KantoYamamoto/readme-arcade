@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift-hard#readme" title="Map"><img src="../../ui/map.png" width="80" alt="Map"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift-hard/21/README.md#play" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="../README.md" title="Map"><img src="../../ui/map.png" width="80" alt="Map"></a><a href="../21/README.md#play" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <p align="center">

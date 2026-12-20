@@ -47,6 +47,6 @@ git commit -m "Add River Bend"
 git push -u origin stage/river-bend
 ```
 
-Open a PR from your fork to `KantoYamamoto/emoji-maze:main`. Include the stage folder and catalog. Link the playable preview on your fork. A maintainer may need to start checks for first-time contributors. If the catalog conflicts, keep both source folders, rerun the build and stage the refreshed catalog. If you deliberately remove a level, remove its folder, then rebuild.
+Open a PR from your fork to the upstream repository’s `main` branch. Include the stage folder and catalog. Link the playable preview on your fork. A maintainer may need to start checks for first-time contributors. If the catalog conflicts, keep both source folders, rerun the build and stage the refreshed catalog. If you deliberately remove a level, remove its folder, then rebuild.
 
 For a new mechanic, start with an issue describing the rule and a small map. Update the engine, art, docs and tests together. Keep each PR focused. Share only work you have permission to license under the [MIT License](LICENSE). Contributions are submitted under MIT.

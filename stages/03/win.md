@@ -8,6 +8,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/stages/01#m00" title="Play again"><img src="../../ui/again.png" width="178" alt="Play again"></a><br>
-<a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="../01/README.md#m00" title="Play again"><img src="../../ui/again.png" width="178" alt="Play again"></a><br>
+<a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>

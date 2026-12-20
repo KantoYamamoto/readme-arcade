@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/KantoYamamoto/emoji-maze#readme">🏠</a>　　 🌲　01 / 03</p>
+<p align="center"><a href="../../README.md">🏠</a>　　 🌲　01 / 03</p>
 
 <a name="m00"></a>
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <details>
@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -58,7 +58,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -72,7 +72,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -86,7 +86,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -100,7 +100,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -114,7 +114,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -128,7 +128,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -142,7 +142,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -156,7 +156,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -170,7 +170,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -184,7 +184,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -198,7 +198,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -212,7 +212,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -226,7 +226,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -240,7 +240,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -254,7 +254,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -268,7 +268,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -282,7 +282,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>
@@ -296,7 +296,7 @@
 </p>
 
 <p align="center">
-<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="#m00" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <hr>

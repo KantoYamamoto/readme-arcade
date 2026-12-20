@@ -1,4 +1,4 @@
-# Emoji Maze
+# README Arcade
 
 This repository is a playable GitHub README. Keep both main campaigns working.
 

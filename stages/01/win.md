@@ -4,6 +4,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/stages/02#m10" title="Next stage"><img src="../../ui/continue.png" width="178" alt="Next stage"></a><br>
-<a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+<a href="../02/README.md#m10" title="Next stage"><img src="../../ui/continue.png" width="178" alt="Next stage"></a><br>
+<a href="../../README.md" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>

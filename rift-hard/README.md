@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift-hard/21/README.md#play" title="Play Time Rift"><img src="../ui/rift.png" width="214" alt="Play Time Rift"></a>
+<a href="21/README.md#play" title="Play Time Rift"><img src="../ui/rift.png" width="214" alt="Play Time Rift"></a>
 </p>
 
 <p align="center">
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-☀️<br><img width="630" src="https://raw.githubusercontent.com/KantoYamamoto/emoji-maze/5f1ebf8a1d039b1e3946c052043ede12f5a85d46/rift-hard/map.png" alt="Day">
+☀️<br><img width="630" src="day.png" alt="Day">
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../ui/home.png" width="90" alt="Home"></a>
+<a href="../README.md" title="Home"><img src="../ui/home.png" width="90" alt="Home"></a>
 </p>
