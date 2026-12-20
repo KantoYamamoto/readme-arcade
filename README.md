@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play">▶ Normal · 15 islands</a>　<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift#readme">🗺️</a>　　<a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift-hard/21/README.md#play">▶ Hard · 28 islands</a>　<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift-hard#readme">🗺️</a>
+<a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play"><img src="ui/normal.png" width="178" alt="Play Normal"></a><a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift#readme" title="Map"><img src="ui/map.png" width="80" alt="Map"></a><br>
+<a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift-hard/21/README.md#play"><img src="ui/hard.png" width="178" alt="Play Hard"></a><a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift-hard#readme" title="Map"><img src="ui/map.png" width="80" alt="Map"></a>
 </p>
 
 <hr>
