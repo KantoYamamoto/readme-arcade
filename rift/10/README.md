@@ -2,7 +2,7 @@
 <p align="center">
 <img width="604" src="../p10.gif" alt="🐭 ➜ 🧀"><br>
 <a href="../05/README.md#play" title="Up"><img src="../../ui/on1.png" width="64" alt="Up"></a><br>
-<a href="#play" title="Left (blocked)"><img src="../../ui/off0.png" width="64" alt="Left (blocked)"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play" title="Shift time"><img src="../../ui/time.png" width="64" alt="Shift time"></a><a href="#play" title="Right (blocked)"><img src="../../ui/off3.png" width="64" alt="Right (blocked)"></a><br>
+<a href="#play" title="Left (blocked)"><img src="../../ui/off0.png" width="64" alt="Left (blocked)"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/5f1ebf8a1d039b1e3946c052043ede12f5a85d46/rift/10/README.md#play" title="Shift time"><img src="../../ui/time.png" width="64" alt="Shift time"></a><a href="../11/README.md#play" title="Right"><img src="../../ui/on3.png" width="64" alt="Right"></a><br>
 <a href="#play" title="Down (blocked)"><img src="../../ui/off2.png" width="64" alt="Down (blocked)"></a>
 </p>
 
@@ -11,5 +11,5 @@
 </p>
 
 <p align="center">
-☀️　·　Normal
+🌙　·　Normal　·　<a href="https://github.com/KantoYamamoto/emoji-maze/commit/192e3bd45073a6dc2529c38102eaf573f344d5fd">🔍 ±</a>
 </p>
