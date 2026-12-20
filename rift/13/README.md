@@ -1,9 +1,15 @@
 <a name="play"></a>
 <p align="center">
-<img width="680" src="../p13.gif" alt="🐭 ➜ 🧀"><br>
-<a href="../12/README.md#play"><img src="../../run/k0.png" width="44" height="33" alt="←"></a><a href="#play"><img src="../../run/d1.png" width="44" height="33" alt="↑"></a><a href="#play"><img src="../../run/d2.png" width="44" height="33" alt="↓"></a><a href="#play"><img src="../../run/d3.png" width="44" height="33" alt="→"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/fbbd88bf6f5d3f5ed09fc99a436db54ddb43035d/rift/13/README.md#play"><img src="../clock1.png" width="77" height="33" alt="⌛"></a>
+<img width="604" src="../p13.gif" alt="🐭 ➜ 🧀"><br>
+<a href="../08/README.md#play" title="Up"><img src="../../ui/on1.png" width="64" alt="Up"></a><br>
+<a href="#play" title="Left (blocked)"><img src="../../ui/off0.png" width="64" alt="Left (blocked)"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/13/README.md#play" title="Shift time"><img src="../../ui/time.png" width="64" alt="Shift time"></a><a href="../14/README.md#play" title="Right"><img src="../../ui/on3.png" width="64" alt="Right"></a><br>
+<a href="#play" title="Down (blocked)"><img src="../../ui/off2.png" width="64" alt="Down (blocked)"></a>
 </p>
 
 <p align="center">
-🌙　 ✦　 <a href="https://github.com/KantoYamamoto/emoji-maze/commit/8c255abaac6cd70f29c6a2ed726e6df6783179f5">🔍　±</a>　 ✦　 <a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift#readme">🗺️</a>　 ✦　 <a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play">🔄</a>
+<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift#readme" title="Map"><img src="../../ui/map.png" width="80" alt="Map"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+</p>
+
+<p align="center">
+☀️
 </p>
