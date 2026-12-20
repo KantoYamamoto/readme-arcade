@@ -1,13 +1,15 @@
 <a name="play"></a>
 <p align="center">
-<img src="../../ui/secret.png" width="520" alt="Secret ending">
+<img width="604" src="../p01.gif" alt="🐭 ➜ 🧀"><br>
+<a href="#play" title="Up (blocked)"><img src="../../ui/off1.png" width="64" alt="Up (blocked)"></a><br>
+<a href="../00/README.md#play" title="Left"><img src="../../ui/on0.png" width="64" alt="Left"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/8429a6b6b866862648c41974f9bcb0f7e83fa7db/rift/01/README.md#play" title="Shift time"><img src="../../ui/time.png" width="64" alt="Shift time"></a><a href="#play" title="Right (blocked)"><img src="../../ui/off3.png" width="64" alt="Right (blocked)"></a><br>
+<a href="#play" title="Down (blocked)"><img src="../../ui/off2.png" width="64" alt="Down (blocked)"></a>
 </p>
 
 <p align="center">
-<img width="520" src="../../rift/secret.gif" alt="🏆">
+<a href="https://github.com/KantoYamamoto/emoji-maze/tree/main/rift#readme" title="Map"><img src="../../ui/map.png" width="80" alt="Map"></a><a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play" title="Reset"><img src="../../ui/reset.png" width="90" alt="Reset"></a><a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/KantoYamamoto/emoji-maze/blob/main/rift/10/README.md#play" title="Play again"><img src="../../ui/again.png" width="178" alt="Play again"></a><br>
-<a href="https://github.com/KantoYamamoto/emoji-maze#readme" title="Home"><img src="../../ui/home.png" width="90" alt="Home"></a>
+🌙　·　<a href="https://github.com/KantoYamamoto/emoji-maze/commit/8c255abaac6cd70f29c6a2ed726e6df6783179f5">🔍 ±</a>
 </p>
