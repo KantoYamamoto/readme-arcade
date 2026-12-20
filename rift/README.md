@@ -8,6 +8,6 @@
 
 <p align="center">☀️</p>
 
-<p align="center"><img width="530" src="https://raw.githubusercontent.com/KantoYamamoto/emoji-maze/39f0cd15679039d35e008352ece50fc5e5ba84bf/rift/map.png" alt="☀️"></p>
+<p align="center"><img width="530" src="https://raw.githubusercontent.com/KantoYamamoto/emoji-maze/fbbd88bf6f5d3f5ed09fc99a436db54ddb43035d/rift/map.png" alt="☀️"></p>
 
 <p align="center"><a href="https://github.com/KantoYamamoto/emoji-maze#readme">🏠</a></p>
