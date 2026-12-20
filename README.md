@@ -35,3 +35,11 @@
 </p>
 
 <p align="center"><a href="puzzles.md">🧩</a></p>
+
+## Community stages
+
+[🎮 Play community stages](community/README.md) · [🛠️ Build a stage](CONTRIBUTING.md) · [日本語ガイド](CONTRIBUTING.ja.md)
+
+Draw a map in a text file and submit it by pull request. The [stage kit](kit/README.md) builds the boards, controls and result screens for both games.
+
+[MIT License](LICENSE)
