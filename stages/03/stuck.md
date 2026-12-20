@@ -1,6 +1,6 @@
 <a name="result"></a>
 <p align="center">
-<img src="../../ui/trapped.png" width="520" alt="Game over — no safe moves left">
+<img src="../../ui/stuck.png" width="520" alt="Game over — crate stuck">
 </p>
 
 <p align="center">
